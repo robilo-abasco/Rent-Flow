@@ -1,0 +1,6 @@
+{
+  "name": "RentFlow",
+  "description": "House rent and tenant billing management system with monthly utility expense tracking and automated SIM SMS messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
